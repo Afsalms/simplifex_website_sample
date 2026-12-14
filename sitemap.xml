@@ -6,7 +6,7 @@
   </url>
   <url>
     <loc>https://simplifex.co.in/case-studies/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-13</lastmod>
   </url>
   <url>
     <loc>https://simplifex.co.in/case-studies/nexora-khata-app/</loc>
@@ -27,5 +27,9 @@
   <url>
     <loc>https://simplifex.co.in/django-performance/</loc>
     <lastmod>2026-12-10</lastmod>
+  </url>
+  <url>
+    <loc>https://simplifex.co.in/case-studies/django-upload-error-fix/</loc>
+    <lastmod>2026-12-13</lastmod>
   </url>
 </urlset>
